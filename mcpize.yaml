@@ -1,0 +1,6 @@
+name: semantic-response-cache-api
+description: "의미론적으로 유사한 LLM 쿼리 응답을 자동 캐싱하여 API 비용 최적화"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
